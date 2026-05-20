@@ -1,0 +1,240 @@
+:root {
+    --DarkBlue: #19283F;
+    --Cyan: #33D1CC;
+    --YellowColor: #FFC400;
+    --SectionColor: #EFF7FA;
+    --WhiteColor: #fff;
+}
+
+body {
+    font-family: "Roboto" , sans-serif;
+}
+
+.Heading {
+    text-align: center;
+    position: relative;
+    padding-bottom: 5px;
+    padding-top: 75px;
+}
+
+.Heading::before {
+    content: "";
+    width: 125px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-bottom: 2px solid var(--Cyan);
+}
+
+/* Start Header */
+
+.navbar {
+    background-color: var(--DarkBlue);
+}
+
+.nav-item .active {
+    color: var(--Cyan) !important;
+}
+
+.nav-item {
+    margin-top: 5px;
+    padding: 0;
+}
+
+.nav-link {
+    margin: 0 10px;
+    color: var(--WhiteColor) !important;
+    font-size: 18px;
+}
+
+.btn-Login {
+    margin-top: 10px;
+}
+
+.nav-link:hover, 
+.vr, 
+.NavSearch {
+    color: var(--Cyan) !important;
+}
+
+.vr {
+    opacity: 1;
+    height: 25px;
+}  
+
+.navbar .navbar-toggler[aria-expanded="true"] {
+    border-color: var(--Cyan);
+}
+
+.navbar-dark .navbar-toggler {
+    color: transparent;
+    border: 1px solid var(--WhiteColor);
+}
+
+body.BorderColor .navbar-toggler {
+    border-color: var(--Cyan) !important;
+}
+
+/* End Header */
+
+/* Start Landing */
+.Landing {
+    background-color: var(--DarkBlue);
+    height: 813px;
+}
+/* End Landing */
+
+/* Start Features */
+
+.FeaturesHeader {
+    margin-bottom: 100px;
+}
+
+.Features .Box h3 {
+    color: var(--YellowColor);
+}
+
+.number {
+    position: absolute;
+    left: 50%;
+    top: -10%;
+    transform: translateX(-50%);
+    color: var(--SectionColor);
+    font-weight: bold;
+    font-size: 192px;
+    z-index: -1;
+}
+
+.After-Number {
+    color: var(--Cyan);
+    font-size: 65px;
+    margin-top: 48px;
+}
+/* End Features */
+
+/* Start Our-Works */
+.Our-Works {
+    background-color: var(--SectionColor);
+}
+
+.Our-Works .Boxs .Box .Image {    
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.Our-Works .Boxs .Box .Image::before {
+    content: "Application";
+    width: 100%;
+    height: 100%;
+    font-size: 30px;
+    font-weight: bold;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--WhiteColor);
+    background-color: rgb(51, 209, 204 , 0.7);
+    z-index: 1000;
+    transition: 0.3s;
+    transform: translateX(-100%);
+}
+
+.Our-Works .Boxs .Box .Image:hover::before {
+    transform: translateX(0%);
+}
+
+.Our-Works .Boxs .Box img {
+    width: 100%;
+}
+
+/* End Our-Works */
+
+/* Start Stuff */
+.StuffDescription {
+    max-width: 500px;
+}
+
+@media (max-width: 992px) {
+    .StuffText {
+        text-align: center;
+        margin: 0 auto 30px;
+        max-width: 540px;
+    }
+}
+/* End Stuff */
+/* Start Team */
+.Our-Team {
+    background-color: var(--SectionColor);
+    padding: 100px 0;
+}
+
+.Our-Team .Header h2 {
+    color: var(--YellowColor);
+}
+
+.Our-PD {
+    line-height: 1.5;
+}
+
+.card-title {
+    background-color: var(--Cyan);
+}
+
+.card-text {
+    padding: 10px 15px 20px;
+}
+/* End Team */
+/* Start Project */
+.Project {
+    background-color: var(--DarkBlue);
+}
+/* End Project */
+/* Start Subscribe */
+.Subscribe {
+    background-color: var(--YellowColor);
+}
+
+.form-control-plaintext {
+    outline: none;
+}
+
+.form-control-plaintext::placeholder {
+    color: var(--WhiteColor);
+}
+/* End Subscribe */
+/* Start Footer */
+.Footer {
+    background-color: var(--DarkBlue);
+}
+
+.Graphberry {
+    color: var(--Cyan);
+}
+
+.Bondi {
+    color: var(--YellowColor);
+}
+
+.Icons li {
+    width: 50px;
+    height: 50px;
+}
+
+.facebook {
+    background-color: #1877F2;
+}
+
+.twitter {
+    background-color: #1DA1F2;    
+}
+
+.linked {
+    background-color: #0A66C2;
+}
+
+.youtube {
+    background-color: #FF0000;
+}
+
+/* End Footer */
